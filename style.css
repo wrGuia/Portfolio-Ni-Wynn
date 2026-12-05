@@ -1,0 +1,213 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.portfolio {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr);
+  margin: 0;
+  min-height: 100vh;
+  font: 1rem/1.5 system-ui, sans-serif;
+  color: #004700;
+  background: #E6FFE6;
+}
+
+h2 {
+  color: #1E7A1E;
+}
+
+nav {
+  padding: 1.25rem;
+  background: #1E7A1E;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  position: sticky;
+  top: 1.25rem;
+}
+
+nav a {
+  display: block;
+  padding: 0.65rem 0.75rem;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+nav a:hover,
+nav a.active {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+main {
+  overflow-wrap: anywhere;
+}
+
+section {
+  margin: 0 1.25rem;
+  padding: 1.25rem 0;
+  scroll-margin-top: 6rem;
+  border-bottom: 1px solid #B8E6B8;
+}
+
+section:last-of-type {
+  border-bottom: none;
+}
+
+/* Banner: touches the sidebar and stretches to the right edge */
+.banner {
+  background: #2E9E2E;
+  color: #ffffff;
+  padding: 1.5rem;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.banner h1 {
+  margin: 0;
+}
+
+/* Projects: listed top to bottom */
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 600px;
+}
+
+/* Title above the box */
+.project-item h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  font-weight: normal;
+  font-style: oblique;
+  color: #5E6B3A;
+}
+
+/* The box: icon + description */
+.project {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #ffffff;
+  border: 2px solid #B8E6B8;
+  border-radius: 10px;
+}
+
+.project img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 16px;
+}
+
+.project p {
+  margin: 0;
+}
+
+/* Animations */
+.subheading {
+  margin: 2rem 0 0.25rem;
+  color: #1E7A1E;
+}
+
+.note {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  font-style: italic;
+}
+
+.video-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  max-width: 640px;
+}
+
+.video-list video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #000000;
+  border-radius: 10px;
+}
+
+/* Certificate gallery */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.gallery figure {
+  margin: 0;
+  width: 400px;
+  max-width: 100%;
+}
+
+.gallery figcaption {
+  margin-bottom: 0.5rem;
+  min-height: 3em;
+  color: #1E7A1E;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  border: 4px solid #B8E6B8;
+  box-sizing: border-box;
+}
+
+/* Space between section descriptions and their content */
+.project-list,
+.gallery {
+  margin-top: 1.5rem;
+}
+
+/* Tablet: move the menu above the content. */
+@media (max-width: 56rem) {
+  .portfolio {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+  }
+}
+
+/* Phone: leave more room for content. */
+@media (max-width: 36rem) {
+  nav {
+    padding: 0.75rem;
+  }
+
+  section {
+    margin: 0 0.75rem;
+    padding: 0.75rem 0;
+  }
+
+  .banner {
+    padding: 1rem;
+  }
+
+  .banner h1 {
+    font-size: 1.5rem;
+  }
+
+  .gallery figcaption {
+    min-height: 0;
+  }
+}
